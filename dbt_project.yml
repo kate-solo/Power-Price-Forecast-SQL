@@ -1,0 +1,10 @@
+name: power_price_forecast
+version: "1.0.0"
+profile: power_price_forecast
+vars:
+  data_dir: data/raw      # CI overrides this with data/sample
+models:
+  power_price_forecast:
+    +materialized: table
+    staging:
+      +materialized: view

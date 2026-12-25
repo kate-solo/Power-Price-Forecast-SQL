@@ -1,0 +1,535 @@
+{
+  "hours": 26304,
+  "overall": {
+    "weighted_error": 0.07105458295254388,
+    "avg_error_mwh": 1637.501524482967,
+    "error_value_eur_m_per_year": 1165.8462562447326
+  },
+  "years": [
+    {
+      "year": 2023,
+      "actual_twh": 198.07107225,
+      "weighted_error": 0.06912026877261478,
+      "error_value_eur_m": 1237.8889215674965,
+      "shortfall_value_eur_m": 489.9188440775007,
+      "surplus_value_eur_m": 683.352147914999,
+      "negative_price_hours": 301,
+      "hours_above_300_eur": 3,
+      "avg_price": 95.17545205479426,
+      "error_value_change": null
+    },
+    {
+      "year": 2024,
+      "actual_twh": 201.37632975,
+      "weighted_error": 0.07208520121516417,
+      "error_value_eur_m": 1035.799899422497,
+      "shortfall_value_eur_m": 464.0945841099992,
+      "surplus_value_eur_m": 513.9335353974998,
+      "negative_price_hours": 457,
+      "hours_above_300_eur": 41,
+      "avg_price": 78.51203324225852,
+      "error_value_change": -0.16325295317216426
+    },
+    {
+      "year": 2025,
+      "actual_twh": 206.7462917799997,
+      "weighted_error": 0.07190388263804445,
+      "error_value_eur_m": 1223.849947744198,
+      "shortfall_value_eur_m": 451.02866509349894,
+      "surplus_value_eur_m": 726.4269248940998,
+      "negative_price_hours": 573,
+      "hours_above_300_eur": 40,
+      "avg_price": 89.32191210045636,
+      "error_value_change": 0.18155055665341058
+    }
+  ],
+  "technology_years": [
+    {
+      "year": 2023,
+      "technology": "Offshore wind",
+      "actual_twh": 23.5199295,
+      "weighted_error": 0.21070228973262867,
+      "bias": 0.013175443404284014
+    },
+    {
+      "year": 2023,
+      "technology": "Onshore wind",
+      "actual_twh": 119.0071135,
+      "weighted_error": 0.08733407562229463,
+      "bias": 0.0037608109031230306
+    },
+    {
+      "year": 2023,
+      "technology": "Solar",
+      "actual_twh": 55.54402925,
+      "weighted_error": 0.06904175933545549,
+      "bias": 0.001117977950798375
+    },
+    {
+      "year": 2024,
+      "technology": "Offshore wind",
+      "actual_twh": 25.66747975,
+      "weighted_error": 0.1948245912222839,
+      "bias": -0.015548049667790232
+    },
+    {
+      "year": 2024,
+      "technology": "Onshore wind",
+      "actual_twh": 112.560417,
+      "weighted_error": 0.08790229961568106,
+      "bias": 0.001805106141353403
+    },
+    {
+      "year": 2024,
+      "technology": "Solar",
+      "actual_twh": 63.148433,
+      "weighted_error": 0.07909696666582368,
+      "bias": -0.013843090928321214
+    },
+    {
+      "year": 2025,
+      "technology": "Offshore wind",
+      "actual_twh": 26.19456926000005,
+      "weighted_error": 0.17133445812576786,
+      "bias": 0.0265791814741984
+    },
+    {
+      "year": 2025,
+      "technology": "Onshore wind",
+      "actual_twh": 106.76789221000011,
+      "weighted_error": 0.09536819346374915,
+      "bias": 0.008700752639874545
+    },
+    {
+      "year": 2025,
+      "technology": "Solar",
+      "actual_twh": 73.78383030999997,
+      "weighted_error": 0.08041377961908087,
+      "bias": 0.004574976774474261
+    }
+  ],
+  "technology": [
+    {
+      "technology": "Offshore wind",
+      "share_of_output": 0.12435295728654938,
+      "share_of_error": 0.24204167273541888,
+      "weighted_error": 0.191615978586764
+    },
+    {
+      "technology": "Onshore wind",
+      "share_of_output": 0.5581308848666265,
+      "share_of_error": 0.5105787432512854,
+      "weighted_error": 0.0900584293123719
+    },
+    {
+      "technology": "Solar",
+      "share_of_output": 0.3175161578468241,
+      "share_of_error": 0.24737958401329582,
+      "weighted_error": 0.0767000625045706
+    }
+  ],
+  "by_hour": [
+    {
+      "local_hour": 0,
+      "avg_error_mwh": 1148.5477189781031,
+      "weighted_error": 0.06871662522240281,
+      "avg_price": 83.68824817518262,
+      "error_value_eur_per_year": 32290490.339300025,
+      "share_of_value": 0.027697039953887066,
+      "value_rank": 19,
+      "error_rank": 24
+    },
+    {
+      "local_hour": 1,
+      "avg_error_mwh": 1153.0927737226282,
+      "weighted_error": 0.06962778861983775,
+      "avg_price": 78.09649635036504,
+      "error_value_eur_per_year": 29996564.02536665,
+      "share_of_value": 0.02572943376083528,
+      "value_rank": 21,
+      "error_rank": 23
+    },
+    {
+      "local_hour": 2,
+      "avg_error_mwh": 1156.2343704379568,
+      "weighted_error": 0.07054825567866298,
+      "avg_price": 75.2571806569343,
+      "error_value_eur_per_year": 28529054.239733312,
+      "share_of_value": 0.024470683065558975,
+      "value_rank": 22,
+      "error_rank": 22
+    },
+    {
+      "local_hour": 3,
+      "avg_error_mwh": 1175.5980839416063,
+      "weighted_error": 0.0724577026458609,
+      "avg_price": 73.44620437956205,
+      "error_value_eur_per_year": 27740401.30259998,
+      "share_of_value": 0.023794219138253813,
+      "value_rank": 24,
+      "error_rank": 21
+    },
+    {
+      "local_hour": 4,
+      "avg_error_mwh": 1178.9099817518243,
+      "weighted_error": 0.0730550345011276,
+      "avg_price": 74.40638686131382,
+      "error_value_eur_per_year": 28068071.190333363,
+      "share_of_value": 0.024075276684202306,
+      "value_rank": 23,
+      "error_rank": 20
+    },
+    {
+      "local_hour": 5,
+      "avg_error_mwh": 1181.4717883211683,
+      "weighted_error": 0.07270517657301392,
+      "avg_price": 80.32983576642341,
+      "error_value_eur_per_year": 30901962.702966616,
+      "share_of_value": 0.02650603588375697,
+      "value_rank": 20,
+      "error_rank": 19
+    },
+    {
+      "local_hour": 6,
+      "avg_error_mwh": 1246.540437956205,
+      "weighted_error": 0.07277405362356781,
+      "avg_price": 95.69519160583957,
+      "error_value_eur_per_year": 40082184.10910003,
+      "share_of_value": 0.03438033436604872,
+      "value_rank": 18,
+      "error_rank": 18
+    },
+    {
+      "local_hour": 7,
+      "avg_error_mwh": 1296.715383211678,
+      "weighted_error": 0.06835114175236641,
+      "avg_price": 109.47304744525545,
+      "error_value_eur_per_year": 48794316.36126664,
+      "share_of_value": 0.04185313123398992,
+      "value_rank": 16,
+      "error_rank": 17
+    },
+    {
+      "local_hour": 8,
+      "avg_error_mwh": 1421.8272354014584,
+      "weighted_error": 0.062465024398875475,
+      "avg_price": 107.69730839416066,
+      "error_value_eur_per_year": 53305391.42829999,
+      "share_of_value": 0.04572248797195622,
+      "value_rank": 12,
+      "error_rank": 16
+    },
+    {
+      "local_hour": 9,
+      "avg_error_mwh": 1688.817071167883,
+      "weighted_error": 0.06070338808230549,
+      "avg_price": 92.05904197080307,
+      "error_value_eur_per_year": 53994628.63029999,
+      "share_of_value": 0.04631367844695083,
+      "value_rank": 9,
+      "error_rank": 9
+    },
+    {
+      "local_hour": 10,
+      "avg_error_mwh": 1976.675282846716,
+      "weighted_error": 0.06069326128954126,
+      "avg_price": 76.90202554744522,
+      "error_value_eur_per_year": 53635053.534466654,
+      "share_of_value": 0.046005254335360374,
+      "value_rank": 11,
+      "error_rank": 6
+    },
+    {
+      "local_hour": 11,
+      "avg_error_mwh": 2211.9254014598546,
+      "weighted_error": 0.06162562509291433,
+      "avg_price": 66.96522810218976,
+      "error_value_eur_per_year": 54321742.50890002,
+      "share_of_value": 0.04659425907827153,
+      "value_rank": 7,
+      "error_rank": 4
+    },
+    {
+      "local_hour": 12,
+      "avg_error_mwh": 2338.669425182484,
+      "weighted_error": 0.0626424839374789,
+      "avg_price": 59.157664233576575,
+      "error_value_eur_per_year": 53768822.27706673,
+      "share_of_value": 0.04611999394350644,
+      "value_rank": 10,
+      "error_rank": 3
+    },
+    {
+      "local_hour": 13,
+      "avg_error_mwh": 2400.549023722626,
+      "weighted_error": 0.06508092683879081,
+      "avg_price": 54.23850364963508,
+      "error_value_eur_per_year": 52888008.28366665,
+      "share_of_value": 0.04536447923590061,
+      "value_rank": 13,
+      "error_rank": 1
+    },
+    {
+      "local_hour": 14,
+      "avg_error_mwh": 2371.758777372263,
+      "weighted_error": 0.06781252066071898,
+      "avg_price": 56.05470802919707,
+      "error_value_eur_per_year": 54092123.54306658,
+      "share_of_value": 0.046397304321498495,
+      "value_rank": 8,
+      "error_rank": 2
+    },
+    {
+      "local_hour": 15,
+      "avg_error_mwh": 2130.561085766423,
+      "weighted_error": 0.06667533498340662,
+      "avg_price": 66.20772810218989,
+      "error_value_eur_per_year": 50485132.54669998,
+      "share_of_value": 0.043303422107573514,
+      "value_rank": 14,
+      "error_rank": 5
+    },
+    {
+      "local_hour": 16,
+      "avg_error_mwh": 1858.6582846715323,
+      "weighted_error": 0.06579040952412864,
+      "avg_price": 80.25773722627743,
+      "error_value_eur_per_year": 48592801.86740006,
+      "share_of_value": 0.041680282976522695,
+      "value_rank": 17,
+      "error_rank": 7
+    },
+    {
+      "local_hour": 17,
+      "avg_error_mwh": 1705.4055018248175,
+      "weighted_error": 0.06986196992111134,
+      "avg_price": 101.43136861313879,
+      "error_value_eur_per_year": 56937160.14406661,
+      "share_of_value": 0.04883762317637399,
+      "value_rank": 5,
+      "error_rank": 8
+    },
+    {
+      "local_hour": 18,
+      "avg_error_mwh": 1623.1590237226285,
+      "weighted_error": 0.07829086423295398,
+      "avg_price": 119.20531934306563,
+      "error_value_eur_per_year": 65270514.846666686,
+      "share_of_value": 0.05598552510423398,
+      "value_rank": 3,
+      "error_rank": 13
+    },
+    {
+      "local_hour": 19,
+      "avg_error_mwh": 1545.647691605839,
+      "weighted_error": 0.08581358056683547,
+      "avg_price": 130.90710766423365,
+      "error_value_eur_per_year": 67899928.33400007,
+      "share_of_value": 0.05824089408899436,
+      "value_rank": 1,
+      "error_rank": 15
+    },
+    {
+      "local_hour": 20,
+      "avg_error_mwh": 1564.8975912408757,
+      "weighted_error": 0.09285695557153797,
+      "avg_price": 125.00395072992681,
+      "error_value_eur_per_year": 66284613.44989992,
+      "share_of_value": 0.05685536415702616,
+      "value_rank": 2,
+      "error_rank": 14
+    },
+    {
+      "local_hour": 21,
+      "avg_error_mwh": 1635.0169616788314,
+      "weighted_error": 0.09733614718332512,
+      "avg_price": 109.6596167883212,
+      "error_value_eur_per_year": 61256631.61140006,
+      "share_of_value": 0.05254263268701628,
+      "value_rank": 4,
+      "error_rank": 12
+    },
+    {
+      "local_hour": 22,
+      "avg_error_mwh": 1641.1819434306574,
+      "weighted_error": 0.09831068441658576,
+      "avg_price": 99.72128649635052,
+      "error_value_eur_per_year": 56666111.71026673,
+      "share_of_value": 0.048605132457852536,
+      "value_rank": 6,
+      "error_rank": 11
+    },
+    {
+      "local_hour": 23,
+      "avg_error_mwh": 1648.1757481751833,
+      "weighted_error": 0.09824372968747415,
+      "avg_price": 88.01345802919711,
+      "error_value_eur_per_year": 50044547.2579,
+      "share_of_value": 0.04292551182442938,
+      "value_rank": 15,
+      "error_rank": 10
+    }
+  ],
+  "season_blocks_top": [
+    {
+      "season": "Winter",
+      "time_block": "09-12",
+      "hours": 813,
+      "avg_error_mwh": 2029.5312669126697,
+      "avg_price": 108.41532595325964,
+      "avg_error_value_eur": 211391.77664292746,
+      "value_rank": 1
+    },
+    {
+      "season": "Winter",
+      "time_block": "12-15",
+      "hours": 813,
+      "avg_error_mwh": 2220.799003690036,
+      "avg_price": 97.62911439114393,
+      "avg_error_value_eur": 211053.21592902814,
+      "value_rank": 2
+    },
+    {
+      "season": "Winter",
+      "time_block": "18-21",
+      "hours": 813,
+      "avg_error_mwh": 1798.0082533825341,
+      "avg_price": 119.23915129151291,
+      "avg_error_value_eur": 199595.02156285365,
+      "value_rank": 3
+    },
+    {
+      "season": "Autumn",
+      "time_block": "18-21",
+      "hours": 819,
+      "avg_error_mwh": 1516.031440781441,
+      "avg_price": 139.02178266178262,
+      "avg_error_value_eur": 189158.62012014678,
+      "value_rank": 4
+    },
+    {
+      "season": "Spring",
+      "time_block": "18-21",
+      "hours": 828,
+      "avg_error_mwh": 1596.6010628019324,
+      "avg_price": 121.07707729468606,
+      "avg_error_value_eur": 185069.64593285028,
+      "value_rank": 5
+    }
+  ],
+  "evening": {
+    "share_of_value": 0.22362441603727043,
+    "share_of_energy": 0.1620538254221134,
+    "share_of_hours": 0.16666666666666666
+  },
+  "negative_prices": [
+    {
+      "is_negative_price": false,
+      "hours": 24973,
+      "avg_forecast_mwh": 21704.8756533056,
+      "avg_net_error_mwh": 194.3348812717732,
+      "share_below_forecast": 0.4564930124534497,
+      "share_of_all_error": 0.905998287073717
+    },
+    {
+      "is_negative_price": true,
+      "hours": 1331,
+      "avg_forecast_mwh": 46916.30582268971,
+      "avg_net_error_mwh": -2359.8001126972226,
+      "share_below_forecast": 0.7655897821187078,
+      "share_of_all_error": 0.09400171292628562
+    }
+  ],
+  "published_check": [
+    {
+      "year": 2024,
+      "measure": "hours_above_300_eur",
+      "published": 41.0,
+      "ours": 41.0,
+      "gap": 0.0,
+      "tolerance": 0.0,
+      "matches": true
+    },
+    {
+      "year": 2024,
+      "measure": "negative_price_hours",
+      "published": 457.0,
+      "ours": 457.0,
+      "gap": 0.0,
+      "tolerance": 0.0,
+      "matches": true
+    },
+    {
+      "year": 2024,
+      "measure": "solar_twh",
+      "published": 63.2,
+      "ours": 63.148433,
+      "gap": -0.0008159335443038707,
+      "tolerance": 0.01,
+      "matches": true
+    },
+    {
+      "year": 2024,
+      "measure": "wind_offshore_twh",
+      "published": 25.7,
+      "ours": 25.66747975,
+      "gap": -0.0012653793774319855,
+      "tolerance": 0.01,
+      "matches": true
+    },
+    {
+      "year": 2024,
+      "measure": "wind_onshore_twh",
+      "published": 112.6,
+      "ours": 112.560417,
+      "gap": -0.0003515364120780795,
+      "tolerance": 0.01,
+      "matches": true
+    },
+    {
+      "year": 2025,
+      "measure": "hours_above_300_eur",
+      "published": 40.0,
+      "ours": 40.0,
+      "gap": 0.0,
+      "tolerance": 0.0,
+      "matches": true
+    },
+    {
+      "year": 2025,
+      "measure": "negative_price_hours",
+      "published": 573.0,
+      "ours": 573.0,
+      "gap": 0.0,
+      "tolerance": 0.0,
+      "matches": true
+    },
+    {
+      "year": 2025,
+      "measure": "solar_twh",
+      "published": 74.1,
+      "ours": 73.78383030999997,
+      "gap": -0.004266797435897751,
+      "tolerance": 0.01,
+      "matches": true
+    },
+    {
+      "year": 2025,
+      "measure": "wind_offshore_twh",
+      "published": 26.1,
+      "ours": 26.19456926000005,
+      "gap": 0.0036233432950210087,
+      "tolerance": 0.01,
+      "matches": true
+    },
+    {
+      "year": 2025,
+      "measure": "wind_onshore_twh",
+      "published": 106.5,
+      "ours": 106.76789221000011,
+      "gap": 0.0025154198122077087,
+      "tolerance": 0.01,
+      "matches": true
+    }
+  ]
+}

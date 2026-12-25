@@ -1,0 +1,11 @@
+year,measure,published,tolerance,source
+2024,negative_price_hours,457,0,Bundesnetzagentur press release 4 Jan 2026
+2025,negative_price_hours,573,0,Bundesnetzagentur press release 4 Jan 2026
+2024,hours_above_300_eur,41,0,Bundesnetzagentur press release 4 Jan 2026
+2025,hours_above_300_eur,40,0,Bundesnetzagentur press release 4 Jan 2026
+2024,wind_onshore_twh,112.6,0.01,Bundesnetzagentur press release 4 Jan 2026
+2025,wind_onshore_twh,106.5,0.01,Bundesnetzagentur press release 4 Jan 2026
+2024,wind_offshore_twh,25.7,0.01,Bundesnetzagentur press release 4 Jan 2026
+2025,wind_offshore_twh,26.1,0.01,Bundesnetzagentur press release 4 Jan 2026
+2024,solar_twh,63.2,0.01,Bundesnetzagentur press release 4 Jan 2026
+2025,solar_twh,74.1,0.01,Bundesnetzagentur press release 4 Jan 2026
