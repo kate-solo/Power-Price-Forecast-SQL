@@ -59,7 +59,8 @@ fig.subplots_adjust(left=0.06, right=0.97, top=0.82, bottom=0.10, hspace=0.32)
 fig.savefig("results/error_by_hour.png")
 
 if os.environ.get("SKIP_README"):
-    raise SystemExit("results written")
+    print("results written")
+    raise SystemExit
 
 # Power BI hand-over: small star schema and the answer key
 os.makedirs("powerbi/data", exist_ok=True)
