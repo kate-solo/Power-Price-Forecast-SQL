@@ -1,25 +1,25 @@
 {
-  "Total": {
-    "Actual TWh": 606.1936937800008,
-    "Forecast TWh": 604.4814627400008,
-    "Technology Error %": 0.09844591359549518,
-    "Bias %": 0.002824560957279446,
-    "Net Error %": 0.07105458295254388,
-    "Error Value EUR m": 3497.5387687341977,
-    "Average Price EUR/MWh": 87.66144350669124,
-    "Negative Price Hours": 1331,
-    "Below Forecast When Negative %": 0.7655897821187078
+  "Season = Winter": {
+    "Actual TWh": 156.18199143999996,
+    "Forecast TWh": 154.92366609,
+    "Technology Error %": 0.09810534920657824,
+    "Bias %": 0.008056788995954151,
+    "Net Error %": 0.0729231976426387,
+    "Error Value EUR m": 1062.9794377078013,
+    "Average Price EUR/MWh": 99.31482164821642,
+    "Negative Price Hours": 128,
+    "Below Forecast When Negative %": 0.9140625
   },
-  "Year = 2025": {
-    "Actual TWh": 206.74629177999938,
-    "Forecast TWh": 204.7835412400004,
-    "Technology Error %": 0.09965610421648839,
-    "Bias %": 0.009493522341327299,
-    "Net Error %": 0.07190388263804445,
-    "Error Value EUR m": 1223.849947744198,
-    "Average Price EUR/MWh": 89.32191210045636,
-    "Negative Price Hours": 573,
-    "Below Forecast When Negative %": 0.6701570680628273
+  "Time block = 18-21": {
+    "Actual TWh": 60.93418871000005,
+    "Forecast TWh": 59.58682307000004,
+    "Technology Error %": 0.11342169948125982,
+    "Bias %": 0.02211181716741031,
+    "Net Error %": 0.08514333299310134,
+    "Error Value EUR m": 598.3651698917007,
+    "Average Price EUR/MWh": 125.0387925790754,
+    "Negative Price Hours": 7,
+    "Below Forecast When Negative %": 0.8571428571428571
   },
   "Year = 2024 and Season = Summer": {
     "Actual TWh": 48.082135,
@@ -27,38 +27,38 @@
     "Technology Error %": 0.09298229477538798,
     "Bias %": -0.01080325884031564,
     "Net Error %": 0.06578976266340919,
-    "Error Value EUR m": 206.93863891000024,
-    "Average Price EUR/MWh": 74.22502264492762,
+    "Error Value EUR m": 206.93863891000044,
+    "Average Price EUR/MWh": 74.22502264492735,
     "Negative Price Hours": 213,
     "Below Forecast When Negative %": 0.8967136150234741
   },
-  "Season = Winter": {
-    "Actual TWh": 156.18199144000033,
-    "Forecast TWh": 154.92366609000024,
-    "Technology Error %": 0.09810534920657796,
-    "Bias %": 0.008056788995954129,
-    "Net Error %": 0.07292319764263855,
-    "Error Value EUR m": 1062.9794377077992,
-    "Average Price EUR/MWh": 99.31482164821605,
-    "Negative Price Hours": 128,
-    "Below Forecast When Negative %": 0.9140625
+  "Total": {
+    "Actual TWh": 606.1936937800014,
+    "Forecast TWh": 604.4814627399994,
+    "Technology Error %": 0.098445913595495,
+    "Bias %": 0.0028245609572794357,
+    "Net Error %": 0.07105458295254416,
+    "Error Value EUR m": 3497.538768734208,
+    "Average Price EUR/MWh": 87.66144350669076,
+    "Negative Price Hours": 1331,
+    "Below Forecast When Negative %": 0.7655897821187078
   },
-  "Time block = 18-21": {
-    "Actual TWh": 60.93418870999996,
-    "Forecast TWh": 59.58682307000001,
-    "Technology Error %": 0.11342169948125991,
-    "Bias %": 0.02211181716741034,
-    "Net Error %": 0.08514333299310137,
-    "Error Value EUR m": 598.3651698917,
-    "Average Price EUR/MWh": 125.0387925790752,
-    "Negative Price Hours": 7,
-    "Below Forecast When Negative %": 0.8571428571428571
+  "Year = 2025": {
+    "Actual TWh": 206.74629177999932,
+    "Forecast TWh": 204.78354123999998,
+    "Technology Error %": 0.09965610421648856,
+    "Bias %": 0.009493522341327295,
+    "Net Error %": 0.07190388263804443,
+    "Error Value EUR m": 1223.8499477441983,
+    "Average Price EUR/MWh": 89.32191210045666,
+    "Negative Price Hours": 573,
+    "Below Forecast When Negative %": 0.6701570680628273
   },
   "Technology = Solar": {
-    "Actual TWh": 192.47629255999945,
-    "Forecast TWh": 192.95080574999986,
-    "Technology Error %": 0.0767000625045706,
-    "Bias %": -0.002465307200636585,
+    "Actual TWh": 192.47629255999937,
+    "Forecast TWh": 192.9508057499998,
+    "Technology Error %": 0.07670006250457062,
+    "Bias %": -0.0024653072006365824,
     "Net Error %": null,
     "Error Value EUR m": null,
     "Average Price EUR/MWh": null,

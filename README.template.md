@@ -3,9 +3,9 @@
 
 **Business question:** when Germany's wind and solar forecasts are wrong, how much money is that, and at what time of day?
 
-## Answer: {{error}} off, and dearest at {{top_hour}}
+## Answer: {{error}} off, and dearest in the evening
 
-**The day-ahead forecast misses actual wind and solar output by {{error}} on average, and the hour from {{top_hour}} to {{top_hour_end}} is the most expensive.**
+**The day-ahead forecast misses actual wind and solar output by {{error}} on average, and the miss is worth most between 18:00 and 22:00.**
 At day-ahead prices the missed energy is worth about {{value}} billion euros a year. That is a size estimate, not the real balancing bill.
 
 ## What I would recommend
@@ -67,6 +67,7 @@ sum(abs(error_mwh)) / sum(actual_mwh) as weighted_error   -- quiet night hours c
 - **The value is an approximation.** It is the net missed energy times the day-ahead price, whether output was too high or too low. Real imbalance prices differ, and traders correct part of
   the miss during the day.
 - The forecast is published by 18:00 the day before, after the day-ahead auction. It is not the forecast each trader used.
+- The evening peak depends on how value is counted, and hours lie close together. Counting only missing energy, the top hours are {{short_hours}}.
 - Wind and solar errors are netted within an hour. Errors of single plants or regions are larger.
 - Output covers power fed into the public grid, not solar power used at home.
 - Switching off at negative prices is my reading of the pattern. The data does not state the reason.
@@ -74,7 +75,7 @@ sum(abs(error_mwh)) / sum(actual_mwh) as weighted_error   -- quiet night hours c
 ## Run it
 
 ```bash
-python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && uv tool install dbt-oss
+python -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt && uv tool install dbt-oss==2.0.15
 python scripts/download.py                                    # about 1,100 small files, saved as one 0.7 MB file
 dbt build --profiles-dir . && python scripts/report.py
 ```

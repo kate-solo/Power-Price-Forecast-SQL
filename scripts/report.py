@@ -95,6 +95,7 @@ values = {
     "e23": p(year[2023]["weighted_error"], 1), "e24": p(year[2024]["weighted_error"], 1), "e25": p(year[2025]["weighted_error"], 1),
     "v23": f"{year[2023]['error_value_eur_m']:,.0f}", "v24": f"{year[2024]['error_value_eur_m']:,.0f}", "v25": f"{year[2025]['error_value_eur_m']:,.0f}",
     "t23": f"{year[2023]['actual_twh']:.0f}", "t24": f"{year[2024]['actual_twh']:.0f}", "t25": f"{year[2025]['actual_twh']:.0f}", "hours": f"{r['hours']:,}",
+    "short_hours": ", ".join(f"{h['local_hour']}:00" for h in sorted(hours, key=lambda h: h["shortfall_value_rank"])[:3]),
     "winter_block": r["season_blocks_top"][0]["time_block"].replace("-", ":00 to ") + ":00",
 }
 assert r["season_blocks_top"][0]["season"] == "Winter"
