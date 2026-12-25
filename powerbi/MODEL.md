@@ -1,6 +1,6 @@
 # Power BI model
 
-Status: tables, measures and expected results are ready. The report itself has not been built or opened in Power BI Desktop yet.
+Status: built and checked. The report is in [`report/`](report/), all 54 comparisons with `expected.json` match ([check_results.csv](check_results.csv)), and [REPORT_NOTES.md](REPORT_NOTES.md) lists what changed.
 
 ## Tables (`data/`, Parquet)
 

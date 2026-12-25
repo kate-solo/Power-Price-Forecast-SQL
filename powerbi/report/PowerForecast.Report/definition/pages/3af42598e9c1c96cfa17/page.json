@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.1.0/schema.json",
+  "name": "3af42598e9c1c96cfa17",
+  "displayName": "Below zero",
+  "displayOption": "FitToPage",
+  "height": 720,
+  "width": 1280,
+  "visualInteractions": [
+    {
+      "source": "83a7963ad8ebc2412f36",
+      "target": "a9051bb5b09cba3b9d1b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "83a7963ad8ebc2412f36",
+      "target": "cf0fd59ab8a98dbf1906",
+      "type": "NoFilter"
+    },
+    {
+      "source": "83a7963ad8ebc2412f36",
+      "target": "c277d22f91b6bb667135",
+      "type": "NoFilter"
+    },
+    {
+      "source": "83a7963ad8ebc2412f36",
+      "target": "927b3e3744e2867b8a92",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a1c739024d8beeac581c",
+      "target": "a9051bb5b09cba3b9d1b",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a1c739024d8beeac581c",
+      "target": "cf0fd59ab8a98dbf1906",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a1c739024d8beeac581c",
+      "target": "c277d22f91b6bb667135",
+      "type": "NoFilter"
+    },
+    {
+      "source": "a1c739024d8beeac581c",
+      "target": "927b3e3744e2867b8a92",
+      "type": "NoFilter"
+    },
+    {
+      "source": "24c711c1481fa97fb0da",
+      "target": "a1c739024d8beeac581c",
+      "type": "NoFilter"
+    },
+    {
+      "source": "24c711c1481fa97fb0da",
+      "target": "c277d22f91b6bb667135",
+      "type": "NoFilter"
+    }
+  ],
+  "objects": {
+    "background": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#141817'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          },
+          "image": {
+            "image": {
+              "name": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'bg.svg'"
+                  }
+                }
+              },
+              "url": {
+                "expr": {
+                  "ResourcePackageItem": {
+                    "PackageName": "RegisteredResources",
+                    "PackageType": 1,
+                    "ItemName": "bg.svg"
+                  }
+                }
+              },
+              "scaling": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'Fill'"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "outspace": [
+      {
+        "properties": {
+          "color": {
+            "solid": {
+              "color": {
+                "expr": {
+                  "Literal": {
+                    "Value": "'#141817'"
+                  }
+                }
+              }
+            }
+          },
+          "transparency": {
+            "expr": {
+              "Literal": {
+                "Value": "0D"
+              }
+            }
+          }
+        }
+      }
+    ]
+  }
+}

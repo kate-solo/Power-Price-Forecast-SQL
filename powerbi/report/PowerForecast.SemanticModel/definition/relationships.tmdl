@@ -1,0 +1,19 @@
+relationship 'Generation to Date'
+	fromColumn: Generation.date
+	toColumn: Date.date
+
+relationship 'System Hour to Date'
+	fromColumn: 'System Hour'.date
+	toColumn: Date.date
+
+relationship 'Generation to Time of Day'
+	fromColumn: Generation.local_hour
+	toColumn: 'Time of Day'.local_hour
+
+relationship 'System Hour to Time of Day'
+	fromColumn: 'System Hour'.local_hour
+	toColumn: 'Time of Day'.local_hour
+
+relationship 'Generation to Technology'
+	fromColumn: Generation.technology_key
+	toColumn: Technology.technology_key

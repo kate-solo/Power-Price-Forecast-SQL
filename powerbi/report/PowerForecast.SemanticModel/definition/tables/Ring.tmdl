@@ -1,0 +1,12 @@
+/// Two labels for the ring charts; no data and no relationship.
+table Ring
+
+	column Part
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: Part
+
+	partition Ring = m
+		mode: import
+		source = #table(type table [Part = text], {{"Share"}, {"Rest"}})

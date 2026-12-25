@@ -1,0 +1,28 @@
+/// Onshore wind, offshore wind or solar.
+table Technology
+
+	column technology_key
+		dataType: string
+		isKey
+		isHidden
+		summarizeBy: none
+		sourceColumn: technology_key
+
+	column technology
+		dataType: string
+		summarizeBy: none
+		sourceColumn: technology
+
+	column group_name
+		dataType: string
+		summarizeBy: none
+		sourceColumn: group_name
+
+	partition Technology = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Technology.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"technology_key", type text}, {"technology", type text}, {"group_name", type text}})
+				in
+				    Typed

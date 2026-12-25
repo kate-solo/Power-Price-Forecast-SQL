@@ -24,7 +24,13 @@ At day-ahead prices the missed energy is worth about {{value}} billion euros a y
 | 2024 | {{t24}} TWh | {{e24}} | €{{v24}}m | {{neg24}} |
 | 2025 | {{t25}} TWh | {{e25}} | €{{v25}}m | {{neg25}} |
 
-Power BI report: in progress. Its tables, measures and expected results are in [`powerbi/`](powerbi/MODEL.md).
+## Power BI report
+
+[![First page of the Power BI report with different filters; over three years the wind and solar forecast is off by 7.1% of output, worth €1,166m a year](docs/powerbi-demo.gif)](docs/powerbi-1.png)
+
+Open `powerbi/report/PowerForecast.pbix` in Power BI Desktop: the data is inside. To use the project version, open `powerbi/report/PowerForecast.pbip`, set the `DataFolder` parameter to your local `powerbi/data/` folder and refresh.
+
+More pages: [time of day](docs/powerbi-2.png), [technology and negative prices](docs/powerbi-3.png). Model, measures and checks: [`powerbi/`](powerbi/MODEL.md), [notes](powerbi/REPORT_NOTES.md).
 
 ## Data model
 

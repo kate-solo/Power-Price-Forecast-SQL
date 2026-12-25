@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "PowerForecast"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "9799fc31-027f-4b4b-8247-e2aaa7564a15"
+  }
+}

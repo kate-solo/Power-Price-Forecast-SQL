@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "PowerForecast"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "28178a7a-7f1e-4eaf-891a-06efa872e9f0"
+  }
+}

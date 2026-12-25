@@ -1,0 +1,73 @@
+/// One row per hour: net error of wind and solar together, price and value of the error. Technology does not filter it.
+table 'System Hour'
+
+	column hour_utc
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+		sourceColumn: hour_utc
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: date
+
+	column local_hour
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: local_hour
+
+	column forecast_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: forecast_mwh
+
+	column actual_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: actual_mwh
+
+	column net_error_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: net_error_mwh
+
+	column abs_error_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: abs_error_mwh
+
+	column price_eur_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: price_eur_mwh
+
+	column is_negative_price
+		dataType: boolean
+		isHidden
+		summarizeBy: none
+		sourceColumn: is_negative_price
+
+	column error_value_eur
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: error_value_eur
+
+	partition 'System Hour' = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "System Hour.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"hour_utc", type datetime}, {"date", type date}, {"local_hour", Int64.Type}, {"forecast_mwh", type number}, {"actual_mwh", type number}, {"net_error_mwh", type number}, {"abs_error_mwh", type number}, {"price_eur_mwh", type number}, {"is_negative_price", type logical}, {"error_value_eur", type number}})
+				in
+				    Typed

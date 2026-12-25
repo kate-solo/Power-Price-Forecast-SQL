@@ -1,0 +1,113 @@
+/// Holds the measures only.
+table 'Key Measures'
+
+	/// Energy produced.
+	measure 'Actual TWh' = DIVIDE ( SUM ( Generation[actual_mwh] ), 1e6 )
+		formatString: #,0
+
+	/// Energy forecast the day before.
+	measure 'Forecast TWh' = DIVIDE ( SUM ( Generation[forecast_mwh] ), 1e6 )
+		formatString: #,0
+
+	/// Average miss of each technology, weighted by output.
+	measure 'Technology Error %' = DIVIDE ( SUM ( Generation[abs_error_mwh] ), SUM ( Generation[actual_mwh] ) )
+		formatString: 0.0%
+
+	/// Whether output runs above (+) or below (-) forecast.
+	measure 'Bias %' = DIVIDE ( SUM ( Generation[error_mwh] ), SUM ( Generation[actual_mwh] ) )
+		formatString: +0.0%;-0.0%;0.0%
+
+	/// Average miss of wind and solar together; blank when a technology is picked, because the net error of an hour cannot be split.
+	measure 'Net Error %' = IF ( NOT ISCROSSFILTERED ( Technology[technology_key] ), DIVIDE ( SUM ( 'System Hour'[abs_error_mwh] ), SUM ( 'System Hour'[actual_mwh] ) ) )
+		formatString: 0.0%
+
+	/// Missed energy at the day-ahead price, million euros.
+	measure 'Error Value EUR m' = IF ( NOT ISCROSSFILTERED ( Technology[technology_key] ), DIVIDE ( SUM ( 'System Hour'[error_value_eur] ), 1e6 ) )
+		formatString: €#,0"m"
+
+	/// Plain average of hourly prices.
+	measure 'Average Price EUR/MWh' = IF ( NOT ISCROSSFILTERED ( Technology[technology_key] ), AVERAGE ( 'System Hour'[price_eur_mwh] ) )
+		formatString: 0.00
+
+	/// Hours with a price below zero.
+	measure 'Negative Price Hours' = IF ( NOT ISCROSSFILTERED ( Technology[technology_key] ), CALCULATE ( COUNTROWS ( 'System Hour' ), 'System Hour'[is_negative_price] = TRUE () ) )
+		formatString: #,0
+
+	/// In those hours, how often output stayed below forecast.
+	measure 'Below Forecast When Negative %' =
+			DIVIDE (
+			    CALCULATE ( COUNTROWS ( 'System Hour' ), 'System Hour'[is_negative_price] = TRUE (), 'System Hour'[net_error_mwh] < 0 ),
+			    [Negative Price Hours]
+			)
+		formatString: 0.0%
+
+	/// Error Value divided by the number of years in the selection.
+	measure 'Value per Year EUR m' = DIVIDE ( [Error Value EUR m], DISTINCTCOUNT ( 'Date'[year] ) )
+		formatString: €#,0"m"
+		displayFolder: Display
+
+	/// Average miss of wind and solar together in one hour.
+	measure 'Average Miss GWh' = IF ( NOT ISCROSSFILTERED ( Technology[technology_key] ), DIVIDE ( AVERAGE ( 'System Hour'[abs_error_mwh] ), 1000 ) )
+		formatString: 0.0
+		displayFolder: Display
+
+	/// Average value of the miss in one hour, thousand euros.
+	measure 'Value per Hour EUR k' = IF ( NOT ISCROSSFILTERED ( Technology[technology_key] ), DIVIDE ( AVERAGE ( 'System Hour'[error_value_eur] ), 1000 ) )
+		formatString: €#,0"k"
+		displayFolder: Display
+
+	/// Clock hour with the largest average miss.
+	measure 'Hour of Largest Miss' =
+			VAR best = TOPN ( 1, VALUES ( 'Time of Day'[local_hour] ), [Average Miss GWh], DESC )
+			RETURN
+			    FORMAT ( MINX ( best, 'Time of Day'[local_hour] ), "00" ) & ":00"
+		displayFolder: Display
+
+	/// Bias % rounded to one decimal so that a tiny shortfall does not read as -0.0%.
+	measure 'Bias, Shown' = IF ( NOT ISBLANK ( [Bias %] ), ROUND ( [Bias %], 3 ) + 0 )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: Display
+
+	/// Net Error % and the rest of the ring.
+	measure 'Net Error Ring' =
+			IF (
+			    NOT ISBLANK ( [Net Error %] ),
+			    SWITCH ( SELECTEDVALUE ( Ring[Part] ), "Share", [Net Error %], "Rest", 1 - [Net Error %] )
+			)
+		formatString: 0.0%
+		displayFolder: Display
+
+	/// Below Forecast When Negative % and the rest of the ring.
+	measure 'Below Forecast Ring' =
+			IF (
+			    NOT ISBLANK ( [Below Forecast When Negative %] ),
+			    SWITCH ( SELECTEDVALUE ( Ring[Part] ), "Share", [Below Forecast When Negative %], "Rest", 1 - [Below Forecast When Negative %] )
+			)
+		formatString: 0.0%
+		displayFolder: Display
+
+	/// Bright for the hour with the largest average miss, quieter for the others.
+	measure 'Miss Colour' = IF ( [Average Miss GWh] = MAXX ( ALLSELECTED ( 'Time of Day' ), [Average Miss GWh] ), "#6ee79a", "#1f7f41" )
+		displayFolder: Display
+
+	/// Bright for the hour worth most, quieter for the others.
+	measure 'Value Colour' = IF ( [Error Value EUR m] = MAXX ( ALLSELECTED ( 'Time of Day' ), [Error Value EUR m] ), "#6ee79a", "#1f7f41" )
+		displayFolder: Display
+
+	/// Clock hour whose misses are worth most.
+	measure 'Hour of Highest Value' =
+			VAR best = TOPN ( 1, VALUES ( 'Time of Day'[local_hour] ), [Error Value EUR m], DESC )
+			RETURN
+			    FORMAT ( MINX ( best, 'Time of Day'[local_hour] ), "00" ) & ":00"
+		displayFolder: Display
+
+	column Key
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Key
+
+	partition 'Key Measures' = m
+		mode: import
+		source = #table(type table [Key = Int64.Type], {})

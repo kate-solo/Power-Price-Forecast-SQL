@@ -1,0 +1,61 @@
+/// One row per hour and technology: forecast, actual and error in MWh.
+table Generation
+
+	column hour_utc
+		dataType: dateTime
+		isHidden
+		summarizeBy: none
+		sourceColumn: hour_utc
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: yyyy-mm-dd
+		summarizeBy: none
+		sourceColumn: date
+
+	column local_hour
+		dataType: int64
+		isHidden
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: local_hour
+
+	column technology_key
+		dataType: string
+		isHidden
+		summarizeBy: none
+		sourceColumn: technology_key
+
+	column forecast_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: forecast_mwh
+
+	column actual_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: actual_mwh
+
+	column error_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: error_mwh
+
+	column abs_error_mwh
+		dataType: double
+		isHidden
+		summarizeBy: none
+		sourceColumn: abs_error_mwh
+
+	partition Generation = m
+		mode: import
+		source =
+				let
+				    Source = Parquet.Document(File.Contents(DataFolder & "Generation.parquet")),
+				    Typed = Table.TransformColumnTypes(Source, {{"hour_utc", type datetime}, {"date", type date}, {"local_hour", Int64.Type}, {"technology_key", type text}, {"forecast_mwh", type number}, {"actual_mwh", type number}, {"error_mwh", type number}, {"abs_error_mwh", type number}})
+				in
+				    Typed
